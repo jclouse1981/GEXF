@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf version="1.2" xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http:///www.gexf.net/1.1draft/viz">
+  <meta/>
+  <graph defaultedgetype="directed">
+    <attributes class="node">
+      <attribute id="Label" title="Label" type="string"/>
+      <attribute id="modularityClass" title="modularityClass" type="integer"/>
+      <attribute id="betweennessCentrality" title="betweennessCentrality" type="integer"/>
+      <attribute id="rawSize" title="rawSize" type="integer"/>
+    </attributes>
+    <attributes class="edge">
+      <attribute id="disparity" title="disparity" type="double"/>
+      <attribute id="simmelianStrength" title="simmelianStrength" type="integer"/>
+      <attribute id="rawWeight" title="rawWeight" type="double"/>
+    </attributes>
+    <nodes>
+      <node id="1" label="US">
+        <attvalues>
+          <attvalue for="Label" value="US"/>
+          <attvalue for="modularityClass" value="0"/>
+          <attvalue for="betweennessCentrality" value="0"/>
+          <attvalue for="rawSize" value="10"/>
+        </attvalues>
+        <viz:color r="252" g="141" b="89"/>
+        <viz:size value="10"/>
+        <viz:position x="500" y="-500"/>
+      </node>
+      <node id="2" label="UK">
+        <attvalues>
+          <attvalue for="Label" value="UK"/>
+          <attvalue for="modularityClass" value="0"/>
+          <attvalue for="betweennessCentrality" value="0"/>
+          <attvalue for="rawSize" value="10"/>
+        </attvalues>
+        <viz:color r="252" g="141" b="89"/>
+        <viz:size value="10"/>
+        <viz:position x="-190.98300562505256" y="451.05651629515353"/>
+      </node>
+      <node id="3" label="GE">
+        <attvalues>
+          <attvalue for="Label" value="GE"/>
+          <attvalue for="modularityClass" value="0"/>
+          <attvalue for="betweennessCentrality" value="0"/>
+          <attvalue for="rawSize" value="10"/>
+        </attvalues>
+        <viz:color r="252" g="141" b="89"/>
+        <viz:size value="10"/>
+        <viz:position x="-1309.0169943749474" y="87.78525229247327"/>
+      </node>
+      <node id="4" label="JP">
+        <attvalues>
+          <attvalue for="Label" value="JP"/>
+          <attvalue for="modularityClass" value="0"/>
+          <attvalue for="betweennessCentrality" value="0"/>
+          <attvalue for="rawSize" value="10"/>
+        </attvalues>
+        <viz:color r="252" g="141" b="89"/>
+        <viz:size value="10"/>
+        <viz:position x="-1309.0169943749474" y="-1087.7852522924732"/>
+      </node>
+      <node id="5" label="CH">
+        <attvalues>
+          <attvalue for="Label" value="CH"/>
+          <attvalue for="modularityClass" value="0"/>
+          <attvalue for="betweennessCentrality" value="0"/>
+          <attvalue for="rawSize" value="10"/>
+        </attvalues>
+        <viz:color r="252" g="141" b="89"/>
+        <viz:size value="10"/>
+        <viz:position x="-190.98300562505278" y="-1451.0565162951536"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="1" source="1" target="2" weight="3.0600166712975825">
+        <attvalues>
+          <attvalue for="disparity" value="0.3565527786797871"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.0600166712975825"/>
+        </attvalues>
+        <viz:color r="252" g="156" b="103"/>
+        <viz:position x="500" y="-500"/>
+      </edge>
+      <edge id="2" source="1" target="3" weight="3.2475687691025286">
+        <attvalues>
+          <attvalue for="disparity" value="0.3165983449766516"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.2475687691025286"/>
+        </attvalues>
+        <viz:color r="253" g="176" b="120"/>
+        <viz:position x="-190.98300562505256" y="451.05651629515353"/>
+      </edge>
+      <edge id="3" source="1" target="4" weight="3.5601555987774383">
+        <attvalues>
+          <attvalue for="disparity" value="0.4283524031734503"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.5601555987774383"/>
+        </attvalues>
+        <viz:color r="253" g="195" b="137"/>
+        <viz:position x="-1309.0169943749474" y="87.78525229247327"/>
+      </edge>
+      <edge id="4" source="1" target="5" weight="9.249235898860794">
+        <attvalues>
+          <attvalue for="disparity" value="0.08508032025273946"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="9.249235898860794"/>
+        </attvalues>
+        <viz:color r="182" g="213" b="210"/>
+        <viz:position x="-1309.0169943749474" y="-1087.7852522924732"/>
+      </edge>
+      <edge id="5" source="3" target="1" weight="3.0600166712975825">
+        <attvalues>
+          <attvalue for="disparity" value="0.5761045381142728"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.0600166712975825"/>
+        </attvalues>
+        <viz:color r="252" g="156" b="103"/>
+        <viz:position x="-190.98300562505278" y="-1451.0565162951536"/>
+      </edge>
+      <edge id="6" source="3" target="2" weight="3.13816337871631">
+        <attvalues>
+          <attvalue for="disparity" value="0.19986462548039582"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.13816337871631"/>
+        </attvalues>
+        <viz:color r="253" g="166" b="111"/>
+      </edge>
+      <edge id="7" source="3" target="4" weight="3.13816337871631">
+        <attvalues>
+          <attvalue for="disparity" value="0.42981692596619375"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.13816337871631"/>
+        </attvalues>
+        <viz:color r="253" g="166" b="111"/>
+      </edge>
+      <edge id="8" source="3" target="5" weight="3.2475687691025286">
+        <attvalues>
+          <attvalue for="disparity" value="0.3165983449766516"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.2475687691025286"/>
+        </attvalues>
+        <viz:color r="253" g="176" b="120"/>
+      </edge>
+      <edge id="9" source="4" target="1" weight="3.9977771603223116">
+        <attvalues>
+          <attvalue for="disparity" value="0.31509666159475164"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.9977771603223116"/>
+        </attvalues>
+        <viz:color r="254" g="214" b="155"/>
+      </edge>
+      <edge id="10" source="4" target="2" weight="3.0131286468463463">
+        <attvalues>
+          <attvalue for="disparity" value="0.6085585494911182"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.0131286468463463"/>
+        </attvalues>
+        <viz:color r="252" g="147" b="94"/>
+      </edge>
+      <edge id="11" source="4" target="3" weight="3.0600166712975825">
+        <attvalues>
+          <attvalue for="disparity" value="0.5761045381142728"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.0600166712975825"/>
+        </attvalues>
+        <viz:color r="252" g="156" b="103"/>
+      </edge>
+      <edge id="12" source="4" target="5" weight="8.061405946096137">
+        <attvalues>
+          <attvalue for="disparity" value="0.05328837568765842"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="8.061405946096137"/>
+        </attvalues>
+        <viz:color r="201" g="224" b="205"/>
+      </edge>
+      <edge id="13" source="5" target="1" weight="12">
+        <attvalues>
+          <attvalue for="disparity" value="0.04589959260407153"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="12"/>
+        </attvalues>
+        <viz:color r="145" g="191" b="219"/>
+      </edge>
+      <edge id="14" source="5" target="3" weight="3.9977771603223116">
+        <attvalues>
+          <attvalue for="disparity" value="0.07989089251424535"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.9977771603223116"/>
+        </attvalues>
+        <viz:color r="254" g="214" b="155"/>
+      </edge>
+      <edge id="15" source="5" target="4" weight="6.060850236176716">
+        <attvalues>
+          <attvalue for="disparity" value="0.11460694173752267"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="6.060850236176716"/>
+        </attvalues>
+        <viz:color r="238" g="245" b="195"/>
+      </edge>
+      <edge id="16" source="5" target="2" weight="3.3882328424562376">
+        <attvalues>
+          <attvalue for="disparity" value="0.05314086762210747"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.3882328424562376"/>
+        </attvalues>
+        <viz:color r="253" g="185" b="129"/>
+      </edge>
+      <edge id="17" source="2" target="1" weight="3.028132814670742">
+        <attvalues>
+          <attvalue for="disparity" value="0.49379595491427064"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.028132814670742"/>
+        </attvalues>
+        <viz:color r="252" g="151" b="98"/>
+      </edge>
+      <edge id="18" source="2" target="3" weight="3">
+        <attvalues>
+          <attvalue for="disparity" value="0.8232816207968592"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3"/>
+        </attvalues>
+        <viz:color r="252" g="141" b="89"/>
+      </edge>
+      <edge id="19" source="2" target="4" weight="3.003125868296749">
+        <attvalues>
+          <attvalue for="disparity" value="0.7454632858372848"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.003125868296749"/>
+        </attvalues>
+        <viz:color r="252" g="143" b="91"/>
+      </edge>
+      <edge id="20" source="2" target="5" weight="3.020005557099194">
+        <attvalues>
+          <attvalue for="disparity" value="0.5486098464580778"/>
+          <attvalue for="simmelianStrength" value="3"/>
+          <attvalue for="rawWeight" value="3.020005557099194"/>
+        </attvalues>
+        <viz:color r="252" g="149" b="96"/>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
